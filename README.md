@@ -4,16 +4,16 @@ Windows 11向けの軽量な半透明リソースモニターです。CPU、メ�
 
 ## ダウンロード
 
-現在の正式版は **v1.2.11** です。
+現在の正式版は **v1.2.12** です。
 
-- **[最新版をダウンロード（v1.2.11・Windows x64・ZIP）](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.2.11/SysMonitorR-v1.2.11.zip)**
-- [SHA-256確認用ファイル](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.2.11/SysMonitorR-v1.2.11.zip.sha256.txt)
-- [更新内容](https://github.com/mezon-web/SysMonitorR-Releases/releases/tag/v1.2.11) · [過去バージョン](https://github.com/mezon-web/SysMonitorR-Releases/releases)
+- **[最新版をダウンロード（v1.2.12・Windows x64・ZIP）](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.2.12/SysMonitorR-v1.2.12.zip)**
+- [SHA-256確認用ファイル](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.2.12/SysMonitorR-v1.2.12.zip.sha256.txt)
+- [更新内容](https://github.com/mezon-web/SysMonitorR-Releases/releases/tag/v1.2.12) · [過去バージョン](https://github.com/mezon-web/SysMonitorR-Releases/releases)
 
 ## 起動方法
 
 1. ZIPをダウンロードし、書き込み可能なフォルダに展開します。
-2. 展開された `SysMonitorR-v1.2.11` フォルダ内の `SysMonitorR.exe` を起動します。
+2. 展開された `SysMonitorR-v1.2.12` フォルダ内の `SysMonitorR.exe` を起動します。
 3. オーバーレイ、またはタスクトレイのアイコンの右クリックメニューから設定を開きます。
 
 日本語版Windows 11のx64環境向けです。.NETは同梱していません。[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0)を別途インストールしてください。ZIPには `SysMonitorR.exe` とこの `README.md` だけを収録しています。
@@ -65,13 +65,18 @@ PawnIOを有効にする場合は、本アプリを管理者として起動し�
 ZIPとSHA-256確認用ファイルを同じフォルダへ保存し、PowerShellで次を実行します。
 
 ```powershell
-Get-FileHash .\SysMonitorR-v1.2.11.zip -Algorithm SHA256
-Get-Content .\SysMonitorR-v1.2.11.zip.sha256.txt
+Get-FileHash .\SysMonitorR-v1.2.12.zip -Algorithm SHA256
+Get-Content .\SysMonitorR-v1.2.12.zip.sha256.txt
 ```
 
 表示されたハッシュが一致することを確認してください。
 
 ## 変更履歴
+
+### v1.2.12
+
+- 表示していない計測項目の収集を休止し、GPUとネットワークの読み取り負荷を軽減しました。設定画面を開くと全項目の取得状況を確認できます。
+- GPUとVRAMの自動復旧、計測再開時の「準備中」表示、非表示中の画面更新、連続した設定変更の保存を改善しました。
 
 ### v1.2.11
 
