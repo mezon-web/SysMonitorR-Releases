@@ -6,12 +6,12 @@ Windows 11向けの軽量な半透明リソースモニターです。CPU、メ�
 
 ## ダウンロード
 
-この配布物のバージョンは **v1.3.9** です。Windows 11 x64 と [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。.NET は同梱していません。
+この配布物のバージョンは **v1.3.10** です。Windows 11 x64 と [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。.NET は同梱していません。
 
 | 使い方 | ダウンロード | ファイルの確認 |
 |---|---|---|
-| インストールして使う（自動起動に対応） | [SysMonitorR-v1.3.9-Setup.exe](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.9/SysMonitorR-v1.3.9-Setup.exe) | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.9/SysMonitorR-v1.3.9-Setup.exe.sha256.txt) |
-| インストールせずに使う | [SysMonitorR-v1.3.9.zip](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.9/SysMonitorR-v1.3.9.zip) | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.9/SysMonitorR-v1.3.9.zip.sha256.txt) |
+| インストールして使う（自動起動に対応） | [SysMonitorR-v1.3.10-Setup.exe](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.10/SysMonitorR-v1.3.10-Setup.exe) | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.10/SysMonitorR-v1.3.10-Setup.exe.sha256.txt) |
+| インストールせずに使う | [SysMonitorR-v1.3.10.zip](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.10/SysMonitorR-v1.3.10.zip) | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.10/SysMonitorR-v1.3.10.zip.sha256.txt) |
 
 [最新リリース](https://github.com/mezon-web/SysMonitorR-Releases/releases/latest) · [過去のリリース](https://github.com/mezon-web/SysMonitorR-Releases/releases)
 
@@ -90,13 +90,17 @@ Windowsの版や採取タイミングによりタスクマネージャーと差�
 ダウンロードしたファイルと、末尾に `.sha256.txt` が付いた確認用ファイルを同じフォルダーへ保存します。インストーラー版の場合はPowerShellで次を実行します。
 
 ```powershell
-Get-FileHash .\SysMonitorR-v1.3.9-Setup.exe -Algorithm SHA256
-Get-Content .\SysMonitorR-v1.3.9-Setup.exe.sha256.txt
+Get-FileHash .\SysMonitorR-v1.3.10-Setup.exe -Algorithm SHA256
+Get-Content .\SysMonitorR-v1.3.10-Setup.exe.sha256.txt
 ```
 
 表示されたハッシュが一致することを確認してください。ポータブル版では `-Setup.exe` を `.zip` に置き換えます。
 
 ## 変更履歴
+
+### v1.3.10
+
+- v1.3.9 の再配布版を、新しいバージョン番号で識別できるようにしました。機能と設定形式は同じです。
 
 ### v1.3.9
 
