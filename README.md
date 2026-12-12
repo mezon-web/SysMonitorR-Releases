@@ -6,12 +6,12 @@ Windows 11向けの軽量な半透明リソースモニターです。CPU、メ�
 
 ## ダウンロード
 
-この配布物のバージョンは **v1.3.10** です。Windows 11 x64 と [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。.NET は同梱していません。
+この配布物のバージョンは **v1.3.13** です。Windows 11 x64 と [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。.NET は同梱していません。
 
 | 使い方 | ダウンロード | ファイルの確認 |
 |---|---|---|
-| インストールして使う（自動起動に対応） | [SysMonitorR-v1.3.10-Setup.exe](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.10/SysMonitorR-v1.3.10-Setup.exe) | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.10/SysMonitorR-v1.3.10-Setup.exe.sha256.txt) |
-| インストールせずに使う | [SysMonitorR-v1.3.10.zip](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.10/SysMonitorR-v1.3.10.zip) | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.10/SysMonitorR-v1.3.10.zip.sha256.txt) |
+| インストールして使う（自動起動に対応） | [SysMonitorR-v1.3.13-Setup.exe](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.13/SysMonitorR-v1.3.13-Setup.exe) | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.13/SysMonitorR-v1.3.13-Setup.exe.sha256.txt) |
+| インストールせずに使う | [SysMonitorR-v1.3.13.zip](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.13/SysMonitorR-v1.3.13.zip) | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.13/SysMonitorR-v1.3.13.zip.sha256.txt) |
 
 [最新リリース](https://github.com/mezon-web/SysMonitorR-Releases/releases/latest) · [過去のリリース](https://github.com/mezon-web/SysMonitorR-Releases/releases)
 
@@ -40,11 +40,11 @@ Windows サインイン時の動作は、セットアップに表示されたア
 
 ## ポータブル版
 
-.NET 10 Desktop Runtime（x64）がない場合は先にインストールしてください。ZIPを書き込み可能なフォルダーに展開して `SysMonitorR.exe` を起動します。自動起動の項目は表示されません。設定は実行ファイル横の `settings.json` に保存します。
+.NET 10 Desktop Runtime（x64）がない場合は先にインストールしてください。ZIPを書き込み可能なフォルダーに展開して `SysMonitorR.exe` を起動します。自動起動の項目は表示されません。設定は実行ファイル横の `UserData\settings.json` に保存します。
 
-ポータブル版を更新する場合は、トレイの「終了」を選び、新しいZIPを別のフォルダーに展開します。旧版の `settings.json` を新しい `SysMonitorR.exe` の隣にコピーしてから起動してください。
+v1.3.10 以前のポータブル版の設定は読み込まず、初期設定で起動します。v1.3.13 以降のポータブル版を更新する場合は、トレイの「終了」を選び、新しいZIPを別のフォルダーに展開します。`UserData` フォルダーを新しい `SysMonitorR.exe` の隣にコピーしてから起動してください。
 
-ポータブル版の設定をインストーラー版に引き継ぐには、両方のアプリを終了し、`settings.json` を `%LOCALAPPDATA%\SysMonitorR` にコピーしてください。既存の設定も残したい場合は、先にバックアップを取ってください。
+ポータブル版の設定をインストーラー版に引き継ぐには、両方のアプリを終了し、`UserData\settings.json` を `%LOCALAPPDATA%\SysMonitorR` にコピーしてください。既存の設定も残したい場合は、先にバックアップを取ってください。
 
 ## 使い方
 
@@ -83,20 +83,24 @@ Windowsの版や採取タイミングによりタスクマネージャーと差�
 
 設定を保存できない場合は警告を一度表示し、現在の設定で動作を続けます。
 
-壊れた設定は、同じフォルダの `settings.json.corrupt-日時-識別子.bak` に原本を退避してから復旧します。読取りや退避ができない場合、および未対応の形式や設定値が含まれる場合は、原本を保持し、その実行中は設定を保存しません。以前の設定は通常どおり引き継げます。
+壊れた設定は、同じフォルダの `settings.json.corrupt-日時-識別子.bak` に原本を退避してから復旧します。読取りや退避ができない場合、および未対応の形式や設定値が含まれる場合は、原本を保持し、その実行中は設定を保存しません。
 
 ## ファイルの確認
 
 ダウンロードしたファイルと、末尾に `.sha256.txt` が付いた確認用ファイルを同じフォルダーへ保存します。インストーラー版の場合はPowerShellで次を実行します。
 
 ```powershell
-Get-FileHash .\SysMonitorR-v1.3.10-Setup.exe -Algorithm SHA256
-Get-Content .\SysMonitorR-v1.3.10-Setup.exe.sha256.txt
+Get-FileHash .\SysMonitorR-v1.3.13-Setup.exe -Algorithm SHA256
+Get-Content .\SysMonitorR-v1.3.13-Setup.exe.sha256.txt
 ```
 
 表示されたハッシュが一致することを確認してください。ポータブル版では `-Setup.exe` を `.zip` に置き換えます。
 
 ## 変更履歴
+
+### v1.3.13
+
+- ZIP版の設定を起動用EXEの隣の「UserData」に保存します。旧保存先のデータは残りますが、自動移行されず初期状態で始まります。今後の更新時は、終了後に「UserData」を新しいEXEの隣にコピーしてください。インストーラー版の保存先は従来どおりです。 保存先が書き込み不可の場合は起動時に警告して終了します。別の場所には保存しません。 インストーラー版の自動起動設定は引き続き利用できます。
 
 ### v1.3.10
 
