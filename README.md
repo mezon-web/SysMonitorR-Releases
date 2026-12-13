@@ -6,12 +6,12 @@ Windows 11向けの軽量な半透明リソースモニターです。CPU、メ�
 
 ## ダウンロード
 
-この配布物のバージョンは **v1.3.13** です。Windows 11 x64 と [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。.NET は同梱していません。
+この配布物のバージョンは **v1.3.14** です。Windows 11 x64 と [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。.NET は同梱していません。
 
 | 使い方 | ダウンロード | ファイルの確認 |
 |---|---|---|
-| インストールして使う（自動起動に対応） | [SysMonitorR-v1.3.13-Setup.exe](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.13/SysMonitorR-v1.3.13-Setup.exe) | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.13/SysMonitorR-v1.3.13-Setup.exe.sha256.txt) |
-| インストールせずに使う | [SysMonitorR-v1.3.13.zip](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.13/SysMonitorR-v1.3.13.zip) | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.13/SysMonitorR-v1.3.13.zip.sha256.txt) |
+| インストールして使う（自動起動に対応） | [SysMonitorR-v1.3.14-Setup.exe](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.14/SysMonitorR-v1.3.14-Setup.exe) | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.14/SysMonitorR-v1.3.14-Setup.exe.sha256.txt) |
+| インストールせずに使う | [SysMonitorR-v1.3.14.zip](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.14/SysMonitorR-v1.3.14.zip) | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.14/SysMonitorR-v1.3.14.zip.sha256.txt) |
 
 [最新リリース](https://github.com/mezon-web/SysMonitorR-Releases/releases/latest) · [過去のリリース](https://github.com/mezon-web/SysMonitorR-Releases/releases)
 
@@ -27,14 +27,16 @@ Windows サインイン時の動作は、セットアップに表示されたア
 - **通常の権限で自動起動する** を選ぶと、サインイン時に起動します。
 - **管理者権限で自動起動する** は、CPU温度の取得などに管理者権限が必要な場合に選びます。Windowsのタスク スケジューラに登録し、対象の管理者がサインインすると確認画面なしで起動します。
 
-インストール後は、トレイアイコンかオーバーレイを右クリックし、「Windows サインイン時に自動起動」から切り替えられます。必要に応じて Windows が管理者の承認を求めます。変更は次回のサインインから反映されます。
+インストール後は、トレイアイコンかオーバーレイを右クリックし、「サインイン時に自動起動」から切り替えられます。必要に応じて Windows が管理者の承認を求めます。変更は次回のサインインから反映されます。
+
+ショートカットを追加するには「デスクトップにショートカットを作成する」にチェックを入れます。初期設定はオフです。セットアップに表示されたアカウントのデスクトップに作成され、アンインストール時に削除されます。v1.3.13 からの更新時に追加する場合は「更新」→「設定を変更して更新」を選んでください。更新後もセットアップの「変更」で追加・削除できます。
 
 ### インストール済みの場合
 
-- **変更**　アプリを入れ替えずに自動起動の設定を変更します。
+- **変更**　アプリを入れ替えずに自動起動とデスクトップのショートカットを設定します。
 - **修復**　同じバージョンのセットアップなら、アプリのファイルも復元します。別のバージョンなら、現在の版を保ったままショートカットと自動起動の登録を修復します。
 - **削除**　確認後にアンインストールします。個人設定は残ります。
-- **更新**　バージョンが異なるときだけ表示されます。「現在の設定を引き継いで更新」は確認画面に進みます。「設定を変更して更新」は自動起動を選び直してから確認画面に進みます。どちらでもアプリの表示などの個人設定は残ります。
+- **更新**　バージョンが異なるときだけ表示されます。「現在の設定を引き継いで更新」は確認画面に進みます。「設定を変更して更新」は自動起動とショートカットを選び直してから確認画面に進みます。どちらでもアプリの表示などの個人設定は残ります。
 
 操作の前にトレイから「終了」を選び、前回と同じアカウントでセットアップを実行してください。アンインストールするには、セットアップの最初の画面で「削除」を選ぶか、Windows の「インストールされているアプリ」から削除してください。自動起動の登録も解除されます。個人設定は `%LOCALAPPDATA%\SysMonitorR\settings.json` に残ります。
 
@@ -42,7 +44,7 @@ Windows サインイン時の動作は、セットアップに表示されたア
 
 .NET 10 Desktop Runtime（x64）がない場合は先にインストールしてください。ZIPを書き込み可能なフォルダーに展開して `SysMonitorR.exe` を起動します。自動起動の項目は表示されません。設定は実行ファイル横の `UserData\settings.json` に保存します。
 
-v1.3.10 以前のポータブル版の設定は読み込まず、初期設定で起動します。v1.3.13 以降のポータブル版を更新する場合は、トレイの「終了」を選び、新しいZIPを別のフォルダーに展開します。`UserData` フォルダーを新しい `SysMonitorR.exe` の隣にコピーしてから起動してください。
+v1.3.10 以前のポータブル版の設定は読み込まず、初期設定で起動します。v1.3.13以降のポータブル版を更新する場合は、トレイの「終了」を選び、新しいZIPを別のフォルダーに展開します。`UserData` フォルダーを新しい `SysMonitorR.exe` の隣にコピーしてから起動してください。
 
 ポータブル版の設定をインストーラー版に引き継ぐには、両方のアプリを終了し、`UserData\settings.json` を `%LOCALAPPDATA%\SysMonitorR` にコピーしてください。既存の設定も残したい場合は、先にバックアップを取ってください。
 
@@ -81,7 +83,7 @@ Windowsの版や採取タイミングによりタスクマネージャーと差�
 
 ネットワークはWindowsが外向き通信の最適経路として選んだ1つのアダプターを計測します。有線・Wi-Fi・VPNなどの切り替えに追従します。VRAMはGPU Adapter MemoryカウンターとDXGIの総容量を使用します。
 
-設定を保存できない場合は警告を一度表示し、現在の設定で動作を続けます。
+起動時に設定の保存先へ書き込めない場合は、警告を表示して終了します。起動後に設定を保存できない場合は警告を一度表示し、現在の設定で動作を続けます。
 
 壊れた設定は、同じフォルダの `settings.json.corrupt-日時-識別子.bak` に原本を退避してから復旧します。読取りや退避ができない場合、および未対応の形式や設定値が含まれる場合は、原本を保持し、その実行中は設定を保存しません。
 
@@ -90,13 +92,18 @@ Windowsの版や採取タイミングによりタスクマネージャーと差�
 ダウンロードしたファイルと、末尾に `.sha256.txt` が付いた確認用ファイルを同じフォルダーへ保存します。インストーラー版の場合はPowerShellで次を実行します。
 
 ```powershell
-Get-FileHash .\SysMonitorR-v1.3.13-Setup.exe -Algorithm SHA256
-Get-Content .\SysMonitorR-v1.3.13-Setup.exe.sha256.txt
+Get-FileHash .\SysMonitorR-v1.3.14-Setup.exe -Algorithm SHA256
+Get-Content .\SysMonitorR-v1.3.14-Setup.exe.sha256.txt
 ```
 
 表示されたハッシュが一致することを確認してください。ポータブル版では `-Setup.exe` を `.zip` に置き換えます。
 
 ## 変更履歴
+
+### v1.3.14
+
+- セットアップに「デスクトップにショートカットを作成する」を追加しました。初期設定はオフです。更新時は前回の選択を引き継ぎます。
+- オーバーレイとトレイアイコンの右クリックメニューで「設定...」の上に区切り線を追加し、自動起動の項目名を「サインイン時に自動起動」に短縮しました。
 
 ### v1.3.13
 
