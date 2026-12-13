@@ -15,6 +15,16 @@ Windows 11向けの軽量な半透明リソースモニターです。CPU、メ�
 
 [最新リリース](https://github.com/mezon-web/SysMonitorR-Releases/releases/latest) · [変更履歴](CHANGELOG.md) · [過去のリリース](https://github.com/mezon-web/SysMonitorR-Releases/releases)
 
+## 画面イメージ
+
+**モニター表示**　CPUやGPUの使用率、温度、メモリ使用量などを一覧で確認できます。数値は表示例です。
+
+![CPU使用率32%、メモリ使用量19.2GBなどを色分けしたモニター](images/monitor.png)
+
+**表示のカスタマイズ**　必要な項目にチェックを入れ、左端の点をドラッグして表示順を変えられます。
+
+![表示項目の選択、並べ替え、レイアウトと配色の設定画面](images/settings.png)
+
 ## インストーラー版
 
 セットアップでは、Program Files にインストールするために管理者権限が必要です。インストール後はスタートメニューから「SysMonitorR」を起動できます。
