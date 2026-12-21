@@ -109,3 +109,7 @@ Get-Content .\SysMonitorR-v1.3.14-Setup.exe.sha256.txt
 ## クレジット
 
 開発・発行　Mezon-R　｜　© 2026 Mezon-R
+
+---
+
+**[Mezon-R 総合カタログ](https://github.com/mezon-web)**　ほかのゲームやWindowsアプリを画像付きで紹介しています。
