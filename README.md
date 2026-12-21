@@ -1,19 +1,17 @@
 # SysMonitorR
 
-開発・発行　Mezon-R　© 2026 Mezon-R
-
 Windows 11向けの軽量な半透明リソースモニターです。CPU、メモリ、ディスク、GPU、VRAM、ネットワーク、温度、バッテリーを画面上の小さなバーで確認できます。
 
-## ダウンロード
+**v1.3.14　｜　Windows 11 x64**
 
-この配布物のバージョンは **v1.3.14** です。Windows 11 x64 と [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。.NET は同梱していません。
+| 配布形式 | 使い方 | ファイルの確認 |
+| --- | --- | --- |
+| **[インストーラー版 EXE（約3.9 MB）](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.14/SysMonitorR-v1.3.14-Setup.exe)** | スタートメニューに登録し、自動起動を選べます。 | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.14/SysMonitorR-v1.3.14-Setup.exe.sha256.txt) |
+| **[ポータブル版 ZIP（約2.3 MB）](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.14/SysMonitorR-v1.3.14.zip)** | 展開して起動します。自動起動の設定はありません。 | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.14/SysMonitorR-v1.3.14.zip.sha256.txt) |
 
-| 使い方 | ダウンロード | ファイルの確認 |
-|---|---|---|
-| インストールして使う（自動起動に対応） | [SysMonitorR-v1.3.14-Setup.exe](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.14/SysMonitorR-v1.3.14-Setup.exe) | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.14/SysMonitorR-v1.3.14-Setup.exe.sha256.txt) |
-| インストールせずに使う | [SysMonitorR-v1.3.14.zip](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.14/SysMonitorR-v1.3.14.zip) | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.14/SysMonitorR-v1.3.14.zip.sha256.txt) |
+[使い方](#使い方)　｜　[更新内容](https://github.com/mezon-web/SysMonitorR-Releases/releases/tag/v1.3.14)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/SysMonitorR-Releases/releases)
 
-[最新リリース](https://github.com/mezon-web/SysMonitorR-Releases/releases/latest) · [変更履歴](CHANGELOG.md) · [過去のリリース](https://github.com/mezon-web/SysMonitorR-Releases/releases)
+どちらも [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。インストーラー版は未導入の場合にセットアップで導入を選べます。ポータブル版は先に導入してください。
 
 ## 画面イメージ
 
@@ -95,7 +93,7 @@ Windowsの版や採取タイミングによりタスクマネージャーと差�
 
 起動時に設定の保存先へ書き込めない場合は、警告を表示して終了します。起動後に設定を保存できない場合は警告を一度表示し、現在の設定で動作を続けます。
 
-壊れた設定は、同じフォルダの `settings.json.corrupt-日時-識別子.bak` に原本を退避してから復旧します。読取りや退避ができない場合、および未対応の形式や設定値が含まれる場合は、原本を保持し、その実行中は設定を保存しません。
+壊れた設定は、同じフォルダーの `settings.json.corrupt-日時-識別子.bak` に原本を退避してから復旧します。読取りや退避ができない場合、および未対応の形式や設定値が含まれる場合は、原本を保持し、その実行中は設定を保存しません。
 
 ## ファイルの確認
 
@@ -107,3 +105,7 @@ Get-Content .\SysMonitorR-v1.3.14-Setup.exe.sha256.txt
 ```
 
 表示されたハッシュが一致することを確認してください。ポータブル版では `-Setup.exe` を `.zip` に置き換えます。
+
+## クレジット
+
+開発・発行　Mezon-R　｜　© 2026 Mezon-R
