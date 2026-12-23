@@ -2,14 +2,14 @@
 
 Windows 11向けの軽量な半透明リソースモニターです。CPU、メモリ、ディスク、GPU、VRAM、ネットワーク、温度、バッテリーを画面上の小さなバーで確認できます。
 
-**v1.3.15　｜　Windows 11 x64**
+**v1.3.16　｜　Windows 11 x64**
 
 | 配布形式 | 使い方 | ファイルの確認 |
 | --- | --- | --- |
-| **[インストーラー版 EXE（約3.9 MB）](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.15/SysMonitorR-v1.3.15-Setup.exe)** | スタートメニューに登録し、自動起動を選べます。 | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.15/SysMonitorR-v1.3.15-Setup.exe.sha256.txt) |
-| **[ポータブル版 ZIP（約2.3 MB）](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.15/SysMonitorR-v1.3.15.zip)** | 展開して起動します。自動起動の設定はありません。 | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.15/SysMonitorR-v1.3.15.zip.sha256.txt) |
+| **[インストーラー版 EXE（約3.9 MB）](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.16/SysMonitorR-v1.3.16-Setup.exe)** | スタートメニューに登録し、自動起動を選べます。 | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.16/SysMonitorR-v1.3.16-Setup.exe.sha256.txt) |
+| **[ポータブル版 ZIP（約2.3 MB）](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.16/SysMonitorR-v1.3.16.zip)** | 展開して起動します。自動起動の設定はありません。 | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.16/SysMonitorR-v1.3.16.zip.sha256.txt) |
 
-[使い方](#使い方)　｜　[更新内容](https://github.com/mezon-web/SysMonitorR-Releases/releases/tag/v1.3.15)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/SysMonitorR-Releases/releases)
+[使い方](#使い方)　｜　[更新内容](https://github.com/mezon-web/SysMonitorR-Releases/releases/tag/v1.3.16)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/SysMonitorR-Releases/releases)
 
 どちらも [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。インストーラー版は未導入の場合にセットアップで導入を選べます。ポータブル版は先に導入してください。
 
@@ -67,6 +67,7 @@ v1.3.10 以前のポータブル版の設定は読み込まず、初期設定で
 - 「更新とゲージ」では更新間隔を0.5秒、1秒、2秒から選べます。ゲージの変化を滑らかにするかどうかも切り替えられます。
 - 「ネットワーク」を開くと、速度の表示単位をビット・バイトから選択できます。移動平均は初期値5秒、バーの基準速度の下限は 0.1 ～ 100000 MB/s で、初期値は 100 MB/s（800 Mbps）です。
 - 「レイアウトと配色」を開くと、文字サイズ、行間、バーの長さ・太さ、配色、背景の透明度を調整できます。Shift＋左ドラッグでもバーの長さと行間を調整できます。
+- 「レイアウトと配色」の「数値を短く表示する」がオンのときは、単位を含めて最大6文字で表示します。桁数に応じて小数点以下の桁数を減らし、整数が5桁になると単位を繰り上げます。数値にマウスを合わせると詳細を確認できます。
 - 右クリックメニューの「一定時間非表示」で、5分、15分、30分、1時間後に自動表示できます。トレイの「今すぐ表示」で解除できます。
 - 設定の「レイアウトと配色」で「項目名を明るい白で表示する」を選ぶと、バーの色を残して項目名だけを白くできます。Esc キーで設定を閉じられます。
 - 取得できない項目にチェックを付けると「取得不可・予約中」と表示し、取得可能になった時点で自動表示します。表示できる項目がないときは「取得待ち」を右クリックして設定を開けます。
@@ -102,8 +103,8 @@ Windowsの版や採取タイミングによりタスクマネージャーと差�
 ダウンロードしたファイルと、末尾に `.sha256.txt` が付いた確認用ファイルを同じフォルダーへ保存します。インストーラー版の場合はPowerShellで次を実行します。
 
 ```powershell
-Get-FileHash .\SysMonitorR-v1.3.15-Setup.exe -Algorithm SHA256
-Get-Content .\SysMonitorR-v1.3.15-Setup.exe.sha256.txt
+Get-FileHash .\SysMonitorR-v1.3.16-Setup.exe -Algorithm SHA256
+Get-Content .\SysMonitorR-v1.3.16-Setup.exe.sha256.txt
 ```
 
 表示されたハッシュが一致することを確認してください。ポータブル版では `-Setup.exe` を `.zip` に置き換えます。
