@@ -1,4 +1,4 @@
-# SysMonitorR
+# SysMonitorR　<sub><sup>[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=U3lzTW9uaXRvclI)</sup></sub>
 
 Windows 11向けの軽量な半透明リソースモニターです。CPU、メモリ、ディスク、GPU、VRAM、ネットワーク、温度、バッテリーを画面上の小さなバーで確認できます。
 
@@ -9,7 +9,7 @@ Windows 11向けの軽量な半透明リソースモニターです。CPU、メ�
 | **[インストーラー版 EXE（約3.9 MB）](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.16/SysMonitorR-v1.3.16-Setup.exe)** | スタートメニューに登録し、自動起動を選べます。 | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.16/SysMonitorR-v1.3.16-Setup.exe.sha256.txt) |
 | **[ポータブル版 ZIP（約2.3 MB）](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.16/SysMonitorR-v1.3.16.zip)** | 展開して起動します。自動起動の設定はありません。 | [SHA-256](https://github.com/mezon-web/SysMonitorR-Releases/releases/download/v1.3.16/SysMonitorR-v1.3.16.zip.sha256.txt) |
 
-[使い方](#使い方)　｜　[更新内容](https://github.com/mezon-web/SysMonitorR-Releases/releases/tag/v1.3.16)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/SysMonitorR-Releases/releases)
+<sup>[使い方](#使い方)　｜　[更新内容](https://github.com/mezon-web/SysMonitorR-Releases/releases/tag/v1.3.16)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/SysMonitorR-Releases/releases)</sup>
 
 どちらも [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。インストーラー版は未導入の場合にセットアップで導入を選べます。ポータブル版は先に導入してください。
 
